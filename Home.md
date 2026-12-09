@@ -31,4 +31,4 @@ Welcome to the project wiki. EquipSense is a capstone project that turns a sound
 
 ## Repository
 
-`https://github.com/UNH-TCOE-ECECS/EquipSense`
+`https://github.com/nsube/equipsense`
