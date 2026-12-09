@@ -1,0 +1,1 @@
+_EquipSense — MS Data Science capstone, University of New Haven._
